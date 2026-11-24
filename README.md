@@ -1,4 +1,4 @@
-# Hi 👋, I'm xuhao
+# Hi, I'm Liyoh
 
 <img align="right" width="340" src="https://raw.githubusercontent.com/xuhaoliyoh/xuhaoliyoh/main/assets/focus.svg" alt="My workspace: AI applications, backend development and learning in the open" />
 
@@ -8,12 +8,11 @@
 
 - 🔭 探索 AI 应用、MCP 与 Web 开发
 - 🛠 在项目实践中学习，把想法做成作品
-- 📝 整理学习笔记，记录问题与解决过程
 - 🌱 持续学习，也持续分享
 
 ### 🔗 Explore
 
-[我的项目](https://github.com/xuhaoliyoh?tab=repositories) · [学习笔记](https://github.com/xuhaoliyoh/note) · [GitHub Stars](https://github.com/xuhaoliyoh?tab=stars)
+[我的项目](https://github.com/xuhaoliyoh?tab=repositories) · [GitHub Stars](https://github.com/xuhaoliyoh?tab=stars)
 
 <br clear="both" />
 
@@ -30,8 +29,7 @@
 | 项目 | 内容 |
 | :--- | :--- |
 | ⚡ **[XAPI](https://github.com/xuhaoliyoh/x-api)** | API 项目与开发实践 |
-| 🤖 **Agent tool** 🔒 | 私有项目，代码暂未公开 |
-| 📝 **[note](https://github.com/xuhaoliyoh/note)** | 持续整理的学习笔记与知识记录 |
+| 🤖 **[Agent Tool](https://github.com/xuhaoliyoh/Agentool)** | 智能体应用平台，支持工具调用与知识库问答 |
 
 ---
 
