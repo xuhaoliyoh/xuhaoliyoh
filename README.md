@@ -1,12 +1,12 @@
 # Hi, I'm Liyoh
 
-<img align="right" width="340" src="https://raw.githubusercontent.com/xuhaoliyoh/xuhaoliyoh/main/assets/focus.svg" alt="My workspace: AI applications, backend development and learning in the open" />
+<img align="right" width="340" src="https://raw.githubusercontent.com/xuhaoliyoh/xuhaoliyoh/main/assets/focus.svg?v=b37e0f5e" alt="My workspace: AI applications, backend development and learning in the open" />
 
 ### 👨‍💻 AI 应用 · 后端开发 · 开源学习
 
 欢迎来到我的 GitHub，我是 **xuhao_liyoh**。
 
-- 🔭 探索 AI 应用、MCP 与 Web 开发
+- 🔭 我对 AI 应用和后端感兴趣。
 - 🛠 在项目实践中学习，把想法做成作品
 - 🌱 持续学习，也持续分享
 
@@ -19,8 +19,7 @@
 ### 🧩 Learning & Building
 
 ![AI Applications](https://img.shields.io/badge/AI-Applications-6366F1?style=flat-square&labelColor=1E293B)
-![MCP](https://img.shields.io/badge/Agent-MCP-0EA5E9?style=flat-square&labelColor=1E293B)
-![Web Development](https://img.shields.io/badge/Web-Development-14B8A6?style=flat-square&labelColor=1E293B)
+![Backend Development](https://img.shields.io/badge/Backend-Development-14B8A6?style=flat-square&labelColor=1E293B)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-334155?style=flat-square&logo=markdown&logoColor=white)
 
