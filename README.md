@@ -30,6 +30,12 @@
 | ⚡ **[XAPI](https://github.com/xuhaoliyoh/x-api)** | API 项目与开发实践 |
 | 🤖 **[Agent Tool](https://github.com/xuhaoliyoh/Agentool)** | 智能体应用平台，支持工具调用与知识库问答 |
 
+### 🌐 开源贡献
+
+**[MemPalace](https://github.com/MemPalace/mempalace)** · AI 长期记忆系统 · [PR #3331 已合并](https://github.com/MemPalace/mempalace/pull/3331)
+
+优化房间图遍历，确定前 50 个结果后就停止向更深层搜索。在同一分区有 5,000 个房间的本地模拟测试中，两跳查询完整扫描房间列表的次数从 **5,000 次降至 1 次**，结果和排序保持不变。
+
 ---
 
 <p align="center"><sub>Keep learning. Keep building. 把每一次好奇，变成下一次实践。</sub></p>
