@@ -36,6 +36,10 @@
 
 优化房间图遍历，确定前 50 个结果后就停止向更深层搜索。在同一分区有 5,000 个房间的本地模拟测试中，两跳查询完整扫描房间列表的次数从 **5,000 次降至 1 次**，结果和排序保持不变。
 
+**[CocoIndex](https://github.com/cocoindex-io/cocoindex)** · AI 数据处理框架 · [PR #2967 已合并](https://github.com/cocoindex-io/cocoindex/pull/2967)
+
+修复 Python 批处理拆分重试时的结果错配。在合并结果前**逐个子批次核对输入与输出数量**，避免将错配的结果写入缓存，同时保留正常子批次的返回值。
+
 ---
 
 <p align="center"><sub>Keep learning. Keep building. 把每一次好奇，变成下一次实践。</sub></p>
